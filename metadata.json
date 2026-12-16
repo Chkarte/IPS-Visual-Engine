@@ -1,0 +1,6 @@
+{
+  "name": "IPS Visual Engine",
+  "description": "Entorno profesional de preproducción cinematográfica y continuidad visual para Invisible Pixel Studio, orientado a YouTube Shorts con Nano Banana Pro y Google Flow/Veo.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
